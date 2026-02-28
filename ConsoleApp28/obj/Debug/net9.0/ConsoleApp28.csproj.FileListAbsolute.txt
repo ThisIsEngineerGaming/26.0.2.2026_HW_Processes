@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\ConsoleApp28\bin\Debug\net9.0\ConsoleApp28.exe
+C:\Users\User\source\repos\ConsoleApp28\bin\Debug\net9.0\ConsoleApp28.deps.json
+C:\Users\User\source\repos\ConsoleApp28\bin\Debug\net9.0\ConsoleApp28.runtimeconfig.json
+C:\Users\User\source\repos\ConsoleApp28\bin\Debug\net9.0\ConsoleApp28.dll
+C:\Users\User\source\repos\ConsoleApp28\bin\Debug\net9.0\ConsoleApp28.pdb
+C:\Users\User\source\repos\ConsoleApp28\obj\Debug\net9.0\ConsoleApp28.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\ConsoleApp28\obj\Debug\net9.0\ConsoleApp28.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\ConsoleApp28\obj\Debug\net9.0\ConsoleApp28.AssemblyInfo.cs
+C:\Users\User\source\repos\ConsoleApp28\obj\Debug\net9.0\ConsoleApp28.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\ConsoleApp28\obj\Debug\net9.0\ConsoleApp28.dll
+C:\Users\User\source\repos\ConsoleApp28\obj\Debug\net9.0\refint\ConsoleApp28.dll
+C:\Users\User\source\repos\ConsoleApp28\obj\Debug\net9.0\ConsoleApp28.pdb
+C:\Users\User\source\repos\ConsoleApp28\obj\Debug\net9.0\ConsoleApp28.genruntimeconfig.cache
+C:\Users\User\source\repos\ConsoleApp28\obj\Debug\net9.0\ref\ConsoleApp28.dll
